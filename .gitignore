@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+frames/
+*.mp4
+*.yuv
+*.y420
+*.log
+*.zip
+.env*
+inputs/
+work/
+media/
+native/
