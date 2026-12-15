@@ -60,10 +60,10 @@ check 检查必要文件和分段，sample 输出 F5440–5840 无声测试，re
 
 ## 素材与历史源码
 
-下载 art-01.zip 至 art-05.zip，放到同一目录。文件按 SHA-256 去重，assets.csv 记录原始相对路径。可单独解压浏览，也可按下列命令校验并恢复目录。恢复时需要一个尚不存在的目标目录。脚本只用 Python 标准库。
+从 [Releases](https://github.com/wenshen068-cpu/world-search-you/releases/tag/v1.0.0) 下载所有 art-*.zip 到同一目录，或使用下方第一条命令自动下载。下载中断后重复运行会跳过已校验的包。文件按 SHA-256 去重，assets.csv 记录原始相对路径。可单独解压浏览，也可按下列命令校验并恢复目录。恢复时需要一个尚不存在的目标目录。脚本只用 Python 标准库。
 
 ```sh
-python restore.py downloads
+python restore.py downloads --download
 python restore.py downloads --destination restored
 ```
 
